@@ -1357,6 +1357,20 @@ body {
   color: #a0aec0;
 }
 
+/* Visitor count: its line is reserved up front and fades in once the count
+   loads, so nothing shifts. It stays empty if the count can't be loaded. */
+.footer-visits {
+  min-height: 1.6em;
+  margin-top: 0.25rem;
+  font-size: 0.85rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.footer-visits.loaded {
+  opacity: 1;
+}
+
 /* Modal */
 .modal {
   display: none;
