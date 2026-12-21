@@ -1991,7 +1991,7 @@ document.addEventListener("visibilitychange", () => {
 // (UTC); if the count can't be loaded, nothing is shown. The request carries
 // no image data, so images still never leave the browser.
 const VISITS_URL = "https://visits.apoorvdarshan.com/v1/compress-image";
-const VISIT_DAY_KEY = "visit-day";
+const VISIT_DAY_KEY = "compress-image:visit-day";
 
 function loadVisits(onCount) {
   if (
