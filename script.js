@@ -2040,3 +2040,6 @@ document.addEventListener("DOMContentLoaded", () => {
     visitCount.classList.add("loaded");
   });
 });
+
+// The copyright year in the footer follows the calendar. The year in the HTML is the fallback.
+for (const year of document.querySelectorAll("[data-year]")) year.textContent = String(new Date().getFullYear());
