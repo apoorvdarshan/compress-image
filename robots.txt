@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://compress-image.apoorvdarshan.com/sitemap.xml
